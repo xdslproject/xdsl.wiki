@@ -8,7 +8,7 @@ PR title format: ``<tag: title>``
 * be one of the following words:
 
   * compiler: compilation (operator, ir, passes, symbolic, ...)
-  * xdsl: xdsl specific feature
+  * xDSL: xDSL specific feature
   * tests: obv
   * examples: obv
   * builtins: obv
@@ -26,5 +26,5 @@ PR title format: ``<tag: title>``
 
 Examples:
 
-* `xdsl: Add support for arithmetic operations`
+* `xDSL: Add support for arithmetic operations`
 * `install: Update pypi installation`
