@@ -15,4 +15,10 @@ This page documents the configuration of our MLIR-based CI. Furthermore, the des
 
 Github action caches can be used to store data in between CI runs. In this way, we can save a lot of execution time since building MLIR needs about 2h, which would make it hard to quickly iterate on PRs. These caches can not only be shared among runs of the CI on one branch, but also among different branches. This is how this works:
 
-Each cache has a `ref` attached to it. 
+Caches are created with specific "refs". These refs are the events that cause the execution of the CI, so a) the push onto a branch or b) opening a PR on a branch. The github actions only have access to some caches: in the case of a) only for caches created with the same ref (and the default branch, i.e. main) and for b) the caches of the PR ref, the ref of the branch to be merged, the ref of the base branch and the ref of main. 
+
+So say we have `feature-a` based on `main` and `feature-b` based on `feature-a`. On pushing to the `feature-b` branch, an executing CI job has access to all caches created on its own ref and on the `main` ref. On opening a PR to merge `feature-b` into `feature-a`, this has access to all caches with ref `feature-b`, `feature-a`, and `main`. In subsequent runs of the CI on the same PR, it also gains access to caches created on previous CI actions on this PR.
+
+For a specific example, look at https://github.com/xdslproject/xdsl/pull/248. This is a branch on top of `mlir_based_ci` that wants to merge back into it. Tow actions were triggered: one on the push to this branch, the other on the PR. For the push, you can see that the jobs was (hand-)terminated, because the cache was not found. On the other hand, for the CI job on the PR creation, it succeeded in 3 minutes by finding the proper cache. This cache has previously been allocated on the `mlir_based_ci` branch and was triggered by a push to that branch.
+
+In our repo, the merge of the #243 created a push and, therefore, a cache, on the `main` ref. In the future, when creating PRs, these PRs can then access this ref. However, checking caches on other refs __needs__ to be done with the `restore-keys` parameter. The normal `key` parameter only searches on the ref of this particular job.
