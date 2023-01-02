@@ -31,6 +31,7 @@ We likely won't create a permanent video bridge, but everybody will be available
 | George Mitenkov (ETH Zurich) | 08. - 15. | in-person |
 | Jacub Yo (Imperial) | 11. - 15. | in-person |
 |Josse Van Delm (KU Leuven) | 09. - 11. | remote|
+| Shaolun Wang (EDI) | 08. - 15. | in-person |
 
 ## Social Activities
 
