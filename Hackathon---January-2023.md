@@ -43,4 +43,5 @@ We likely won't create a permanent video bridge, but everybody will be available
 |---------------------|------------------------------|
 | Parsing  [#262](https://github.com/xdslproject/xdsl/pull/262)              | Anton, Mathieu      |
 | Jupyter Notebook | Emilien, Mathieu |
-| IRDL  | Theo, Mathieu |
+| IRDL  | Theo, Mathieu, Michel |
+| Testing  | Michel, Mathieu, George |
