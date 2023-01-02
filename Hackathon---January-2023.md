@@ -47,3 +47,4 @@ We likely won't create a permanent video bridge, but everybody will be available
 | Jupyter Notebook | Emilien, Mathieu |
 | IRDL  | Theo, Mathieu, Michel |
 | Testing  | Michel, Mathieu, George |
+| WebGPU backend (to run on Apple M1/M2) | Tobias |
