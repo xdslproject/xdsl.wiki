@@ -34,6 +34,10 @@ We likely won't create a permanent video bridge, but everybody will be available
 
 ## Social Activities
 
+### 12.01.2022
+
+Compiler Social in the Evening?
+
 ### 14.01.2022 - Some outdoor hike?
 
 ## Topics of interest
