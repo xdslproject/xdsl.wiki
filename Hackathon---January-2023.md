@@ -32,6 +32,7 @@ We likely won't create a permanent video bridge, but everybody will be available
 | Jacub Yo (Imperial) | 11. - 15. | in-person |
 |Josse Van Delm (KU Leuven) | 09. - 11. | remote|
 | Shaolun Wang (EDI) | 08. - 15. | in-person |
+| Zhou Qi (EDI) | 08. - 15. | in-person |
 
 ## Social Activities
 
