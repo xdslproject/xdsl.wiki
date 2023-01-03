@@ -4,7 +4,7 @@ This is an informal gathering of xDSL developers and other interested parties to
 
 ## Where
 
-Edinburgh, Informatic Forum
+Edinburgh, [Appleton Tower](https://goo.gl/maps/WS8d1VLfbwA8Dk2Z6), [Room 5.04](https://www.ed.ac.uk/timetabling-examinations/timetabling/room-bookings/bookable-rooms3/room/0201_05_5.04)
 
 ## When
 
