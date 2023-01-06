@@ -19,23 +19,23 @@ We likely won't create a permanent video bridge, but everybody will be available
 
 ## Participants
 
-| Who | When | How |
-|---------------------|---------------|---------------|
-| Tobias Grosser (EDI) | 09. - open-end | in-person|
-| Michel Steuwer (EDI) | 09. - open-end | in-person|
-| Mathieu Fehr (EDI) | 06. - open-end | in-person|
-| Emilien Bauer (EDI) | 09. - open-end | in-person|
-| Anton Lydike (EDI) | 09. - open-end | in-person|
-| Sasha Lopoukhine (EDI) | 09. - open-end | in-person|
-| Nick Brown  (EPCC) | ? | in-person|
-| Martin Luecke (EDI - visiting from Germany) | 07. - 28. | in-person |
-| Theo Degioanni (ENS Rennes) | 08. - 15. | in-person |
-| Michel Weber (ETH Zurich) | 08. - 15. | in-person |
-| George Mitenkov (ETH Zurich) | 08. - 15. | in-person |
-| Jacub Yo (Imperial) | 11. - 15. | in-person |
-|Josse Van Delm (KU Leuven) | 09. - 11. | remote|
-| Shaolun Wang (EDI) | 08. - 15. | in-person |
-| Zhou Qi (EDI) | 08. - 15. | in-person |
+|#| Who | When | How |
+|-|---------------------|---------------|---------------|
+|1| Tobias Grosser (EDI) | 09. - open-end | in-person|
+|2| Michel Steuwer (EDI) | 09. - open-end | in-person|
+|3| Mathieu Fehr (EDI) | 06. - open-end | in-person|
+|4| Emilien Bauer (EDI) | 09. - open-end | in-person|
+|5| Anton Lydike (EDI) | 09. - open-end | in-person|
+|6| Sasha Lopoukhine (EDI) | 09. - open-end | in-person|
+|7| Nick Brown  (EPCC) | ? | in-person|
+|8| Martin Luecke (EDI - visiting from Germany) | 07. - 28. | in-person |
+|9| Theo Degioanni (ENS Rennes) | 08. - 15. | in-person |
+|10| Michel Weber (ETH Zurich) | 08. - 15. | in-person |
+|11| George Mitenkov (ETH Zurich) | 08. - 15. | in-person |
+|12| Jacub Yo (Imperial) | 11. - 15. | in-person |
+|13|Josse Van Delm (KU Leuven) | 09. - 11. | remote|
+|14| Shaolun Wang (EDI) | 08. - 15. | in-person |
+|15| Zhou Qi (EDI) | 08. - 15. | in-person |
 
 ## Social Activities
 
