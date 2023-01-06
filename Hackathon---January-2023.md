@@ -27,15 +27,16 @@ We likely won't create a permanent video bridge, but everybody will be available
 |4| Emilien Bauer (EDI) | 09. - open-end | in-person|
 |5| Anton Lydike (EDI) | 09. - open-end | in-person|
 |6| Sasha Lopoukhine (EDI) | 09. - open-end | in-person|
-|7| Nick Brown  (EPCC) | ? | in-person|
-|8| Martin Luecke (EDI - visiting from Germany) | 07. - 28. | in-person |
-|9| Theo Degioanni (ENS Rennes) | 08. - 15. | in-person |
-|10| Michel Weber (ETH Zurich) | 08. - 15. | in-person |
-|11| George Mitenkov (ETH Zurich) | 08. - 15. | in-person |
-|12| Jacub Yo (Imperial) | 11. - 15. | in-person |
-|13|Josse Van Delm (KU Leuven) | 09. - 11. | remote|
-|14| Shaolun Wang (EDI) | 08. - 15. | in-person |
-|15| Zhou Qi (EDI) | 08. - 15. | in-person |
+|7| Nikos Mavrogeorgis (EDI) | 09. - open-end | in-person|
+|8| Nick Brown  (EPCC) | ? | in-person|
+|9| Martin Luecke (EDI - visiting from Germany) | 07. - 28. | in-person |
+|10| Theo Degioanni (ENS Rennes) | 08. - 15. | in-person |
+|11| Michel Weber (ETH Zurich) | 08. - 15. | in-person |
+|12| George Mitenkov (ETH Zurich) | 08. - 15. | in-person |
+|13| Jacub Yo (Imperial) | 11. - 15. | in-person |
+|14|Josse Van Delm (KU Leuven) | 09. - 11. | remote|
+|15| Shaolun Wang (EDI) | 08. - 15. | in-person |
+|16| Zhou Qi (EDI) | 08. - 15. | in-person |
 
 ## Social Activities
 
