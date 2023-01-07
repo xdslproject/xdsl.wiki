@@ -53,6 +53,6 @@ We likely won't create a permanent video bridge, but everybody will be available
 |---------------------|------------------------------|
 | Parsing  [#262](https://github.com/xdslproject/xdsl/pull/262)              | Anton, Mathieu      |
 | Jupyter Notebook | Emilien, Mathieu |
-| IRDL  | Theo, Mathieu, Michel |
+| IRDL [llvm-project #1](https://github.com/opencompl/llvm-project/pulls) | Theo, Mathieu, Michel |
 | Testing  | Michel, Mathieu, George |
 | WebGPU backend (to run on Apple M1/M2) | Tobias |
