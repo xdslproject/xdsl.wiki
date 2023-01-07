@@ -85,6 +85,7 @@ We likely won't create a permanent video bridge, but everybody will be available
 |14|Josse Van Delm (KU Leuven) | 09. - 11. | remote|
 |15| Shaolun Wang (EDI) | 08. - 15. | in-person |
 |16| Zhou Qi (EDI) | 08. - 15. | in-person |
+|17| George Bisbas (Imperial) | 09. - 13. | remote |
 
 ## Social Activities
 
