@@ -13,7 +13,13 @@ Edinburgh, [Appleton Tower](https://goo.gl/maps/WS8d1VLfbwA8Dk2Z6), [Room 5.04](
 
 The core hackathon takes place Mon-Fri Jan 9-13, but we expect informal activities over the weekends. We also expect some to arrive earlier / stay longer to collaborate effectively.
 
-We start on Monday at 9 am.
+## Schedule
+
+The schedule is open and defined on-the-fly by our attendees. However, we propose the following rough agenda each day
+
+Start: 9:00
+Lunch: 12:30 - 13:30
+End: 17:00 
 
 # Remote participation
 
