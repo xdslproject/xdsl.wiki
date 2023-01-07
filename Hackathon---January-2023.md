@@ -57,7 +57,7 @@ The schedule is open and defined on-the-fly by our attendees. However, we propos
 |12:30 - 13:30 | Lunch|
 |17:00 | Closing|
 
-### Saturday
+### Saturday 14th
 
 Excursion
 
