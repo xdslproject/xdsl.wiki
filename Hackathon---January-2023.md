@@ -17,7 +17,7 @@ We start on Monday at 9:00am.
 
 # Remote participation
 
-We likely won't create a permanent video bridge, but everybody will be available on Zulip, GitHub, and we can do ad-hoc video calls as needed.
+We likely won't create a permanent video bridge, but everybody will be available on Zulip, GitHub, and we can do ad-hoc video calls as needed. For the kick-off we will setup a video bridge at https://meet.grosser.science/xDSL
 
 ## Participants
 
