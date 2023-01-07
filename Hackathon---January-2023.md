@@ -29,7 +29,7 @@ The schedule is open and defined on-the-fly by our attendees. However, we propos
 
 |Time | Activity|
 |-----|---------|
-|09:00 - 09:30 | Breakfast & Welcome|
+|09:00 - 09:30 | Breakfast|
 |12:30 - 13:30 | Lunch|
 |17:00 | Closing|
 
@@ -37,7 +37,7 @@ The schedule is open and defined on-the-fly by our attendees. However, we propos
 
 |Time | Activity|
 |-----|---------|
-|09:00 - 09:30 | Breakfast & Welcome|
+|09:00 - 09:30 | Breakfast |
 |12:30 - 13:30 | Lunch|
 |17:00 | Closing|
 
@@ -45,7 +45,7 @@ The schedule is open and defined on-the-fly by our attendees. However, we propos
 
 |Time | Activity|
 |-----|---------|
-|09:00 - 09:30 | Breakfast & Welcome|
+|09:00 - 09:30 | Breakfast |
 |12:30 - 13:30 | Lunch|
 |17:00 | Closing|
 
@@ -53,7 +53,7 @@ The schedule is open and defined on-the-fly by our attendees. However, we propos
 
 |Time | Activity|
 |-----|---------|
-|09:00 - 09:30 | Breakfast & Welcome|
+|09:00 - 09:30 | Breakfast |
 |12:30 - 13:30 | Lunch|
 |17:00 | Closing|
 
