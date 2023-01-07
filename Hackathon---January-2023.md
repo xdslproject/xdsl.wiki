@@ -13,11 +13,11 @@ Edinburgh, [Appleton Tower](https://goo.gl/maps/WS8d1VLfbwA8Dk2Z6), [Room 5.04](
 
 The core hackathon takes place Mon-Fri Jan 9-13, but we expect informal activities over the weekends. We also expect some to arrive earlier / stay longer to collaborate effectively.
 
-We start on Monday at 9:00am.
+We start on Monday at 9 am.
 
 # Remote participation
 
-We likely won't create a permanent video bridge, but everybody will be available on Zulip, GitHub, and we can do ad-hoc video calls as needed. For the kick-off we will setup a video bridge at https://meet.grosser.science/xDSL
+We likely won't create a permanent video bridge, but everybody will be available on Zulip, GitHub, and we can do ad-hoc video calls as needed. For the kick-off on Monday 9 am we will setup a video bridge at https://meet.grosser.science/xDSL
 
 ## Participants
 
