@@ -11,7 +11,9 @@ Edinburgh, [Appleton Tower](https://goo.gl/maps/WS8d1VLfbwA8Dk2Z6), [Room 5.04](
 
 ## When
 
-The core hackathon takes place Mon-Fri Jan 9-13, but we expect informal activities over the weekends. We also expect some to arrive earlier / stay longer to collaborate effectively,
+The core hackathon takes place Mon-Fri Jan 9-13, but we expect informal activities over the weekends. We also expect some to arrive earlier / stay longer to collaborate effectively.
+
+We start on Monday at 9:00am.
 
 # Remote participation
 
@@ -33,7 +35,7 @@ We likely won't create a permanent video bridge, but everybody will be available
 |10| Theo Degioanni (ENS Rennes) | 08. - 15. | in-person |
 |11| Michel Weber (ETH Zurich) | 08. - 15. | in-person |
 |12| George Mitenkov (ETH Zurich) | 08. - 15. | in-person |
-|13| Jacub Yo (Imperial) | 11. - 15. | in-person |
+|13| Jacub Yo (Imperial) | 11. - 15. | remote |
 |14|Josse Van Delm (KU Leuven) | 09. - 11. | remote|
 |15| Shaolun Wang (EDI) | 08. - 15. | in-person |
 |16| Zhou Qi (EDI) | 08. - 15. | in-person |
