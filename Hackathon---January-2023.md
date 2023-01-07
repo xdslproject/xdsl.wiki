@@ -30,7 +30,7 @@ We likely won't create a permanent video bridge, but everybody will be available
 |5| Anton Lydike (EDI) | 09. - open-end | in-person|
 |6| Sasha Lopoukhine (EDI) | 09. - open-end | in-person|
 |7| Nikos Mavrogeorgis (EDI) | 09. - open-end | in-person|
-|8| Nick Brown  (EPCC) | ? | in-person|
+|8| Nick Brown  (EPCC) | 09. - 12. | in-person (10./11./12)|
 |9| Martin Luecke (EDI - visiting from Germany) | 07. - 28. | in-person |
 |10| Theo Degioanni (ENS Rennes) | 08. - 15. | in-person |
 |11| Michel Weber (ETH Zurich) | 08. - 15. | in-person |
