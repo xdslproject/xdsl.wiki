@@ -105,3 +105,4 @@ We likely won't create a permanent video bridge, but everybody will be available
 | Rewrites | Martin, Mathieu, Tobias, Michel Steuwer|
 | ChocoPy | Tobias, Mathieu, Nikos, Shaolun, Zhou, Michel|
 | Learning GNN | Sasha|
+| Robust Python [frontend](https://github.com/xdslproject/xdsl/tree/frontend) | George|
