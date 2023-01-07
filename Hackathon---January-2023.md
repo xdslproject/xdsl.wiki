@@ -17,8 +17,8 @@ The core hackathon takes place Mon-Fri Jan 9-13, but we expect informal activiti
 
 The schedule is open and defined on-the-fly by our attendees. However, we propose the following rough agenda each day
 
-Start: 9:00
-Lunch: 12:30 - 13:30
+Start: 9:00  
+Lunch: 12:30 - 13:30  
 End: 17:00 
 
 # Remote participation
