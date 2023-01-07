@@ -17,7 +17,7 @@ The core hackathon takes place Mon-Fri Jan 9-13, but we expect informal activiti
 
 The schedule is open and defined on-the-fly by our attendees. However, we propose the following rough agenda each day
 
-### Monday 
+### Monday 9th
 
 |Time | Activity|
 |-----|---------|
@@ -25,7 +25,7 @@ The schedule is open and defined on-the-fly by our attendees. However, we propos
 |12:30 - 13:30 | Lunch|
 |17:00 | Closing|
 
-### Tuesday 
+### Tuesday 10th
 
 |Time | Activity|
 |-----|---------|
@@ -33,7 +33,7 @@ The schedule is open and defined on-the-fly by our attendees. However, we propos
 |12:30 - 13:30 | Lunch|
 |17:00 | Closing|
 
-### Wednesday 
+### Wednesday 11th
 
 |Time | Activity|
 |-----|---------|
@@ -41,7 +41,7 @@ The schedule is open and defined on-the-fly by our attendees. However, we propos
 |12:30 - 13:30 | Lunch|
 |17:00 | Closing|
 
-### Thursday 
+### Thursday 12th
 
 |Time | Activity|
 |-----|---------|
@@ -49,7 +49,7 @@ The schedule is open and defined on-the-fly by our attendees. However, we propos
 |12:30 - 13:30 | Lunch|
 |17:00 | Closing|
 
-### Friday
+### Friday 13th
 
 |Time | Activity|
 |-----|---------|
