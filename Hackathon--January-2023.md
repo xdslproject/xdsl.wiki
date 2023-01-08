@@ -81,11 +81,12 @@ We likely won't create a permanent video bridge, but everybody will be available
 |10| Theo Degioanni (ENS Rennes) | 08. - 15. | in-person |
 |11| Michel Weber (ETH Zurich) | 08. - 15. | in-person |
 |12| George Mitenkov (ETH Zurich) | 08. - 15. | in-person |
-|13| Jacub Yo (Imperial) | 11. - 15. | remote |
-|14|Josse Van Delm (KU Leuven) | 09. - 11. | remote|
-|15| Shaolun Wang (EDI) | 08. - 15. | in-person |
-|16| Zhou Qi (EDI) | 08. - 15. | in-person |
-|17| George Bisbas (Imperial) | 09. - 13. | remote |
+|13| Prathamesh Tagore (VJTI) | 08. - 15. | remote |
+|14| Jacub Yo (Imperial) | 11. - 15. | remote |
+|15|Josse Van Delm (KU Leuven) | 09. - 11. | remote|
+|16| Shaolun Wang (EDI) | 08. - 15. | in-person |
+|17| Zhou Qi (EDI) | 08. - 15. | in-person |
+|18| George Bisbas (Imperial) | 09. - 13. | remote |
 
 ## Social Activities
 
