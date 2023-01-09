@@ -103,7 +103,7 @@ We likely won't create a permanent video bridge, but everybody will be available
 | Jupyter Notebook | Emilien, Mathieu |
 | IRDL [llvm-project #1](https://github.com/opencompl/llvm-project/pulls) | Theo, Mathieu, Michel |
 | Testing  | Michel, Mathieu, George |
-| WebGPU backend (to run on Apple M1/M2) | Tobias |
+| WebGPU backend (to run on Apple M1/M2) | Tobias, Nick |
 | Rewrites | Martin, Mathieu, Tobias, Michel Steuwer|
 | ChocoPy | Tobias, Mathieu, Nikos, Shaolun, Zhou, Michel|
 | Learning GNN | Sasha|
