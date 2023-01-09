@@ -63,7 +63,7 @@ Excursion
 
 # Remote participation
 
-We likely won't create a permanent video bridge, but everybody will be available on Zulip, GitHub, and we can do ad-hoc video calls as needed. For the kick-off on Monday 9 am we will setup a video bridge at https://meet.grosser.science/xDSL
+Everybody will be available on Zulip, GitHub, and we can do ad-hoc video calls as needed. We have setup a video bridge at https://meet.grosser.science/xDSL
 
 ## Participants
 
