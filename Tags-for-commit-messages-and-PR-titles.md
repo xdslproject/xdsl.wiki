@@ -7,8 +7,8 @@ PR title format: ``<tag: title>``
 * start with a lower case letter
 * be one of the following words:
 
-  * compiler: compilation (operator, ir, passes, symbolic, ...)
-  * xDSL: xDSL specific feature
+  * xDSL: compilation (operator, ir, passes, symbolic, ...)
+  * dialects: changes on the dialects
   * tests: obv
   * examples: obv
   * builtins: obv
