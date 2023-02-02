@@ -9,11 +9,12 @@ PR title format: ``<tag: title>``
 
   * xDSL: compilation (operator, ir, passes, symbolic, ...)
   * dialects: changes on the dialects
+  * docs: update documentation
   * tests: obv
   * examples: obv
   * builtins: obv
   * bench: anything related to benchmarking and profiling
-  * misc: tools, docstring/comment updates, pep8 fixups, etc
+  * misc: tools, pep8 fixups, etc
   * ci: continuous integration-related
   * reqs: package dependence updates
   * install: related to installation (pip ...)
