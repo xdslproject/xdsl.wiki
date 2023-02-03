@@ -7,7 +7,9 @@ PR title format: ``<tag: title>``
 * start with a lower case letter
 * be one of the following words:
 
-  * xDSL: compilation (operator, ir, passes, symbolic, ...)
+  * core: changes on the core part of xDSL (ir, textual format, ...)
+  * rewriting: changes on xDSL rewrite engine
+  * frontend: changes on the Python embedding of xDSL 
   * dialects: changes on the dialects
   * docs: update documentation
   * tests: obv
