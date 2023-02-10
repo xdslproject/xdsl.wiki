@@ -3,13 +3,10 @@ This page documents the configuration of our MLIR-based CI. Furthermore, the des
 
 - On PRs/Pushes on main, the MLIR-based CI workflow is triggered.
 - From the MLIR repo, only the commit we want is cloned (no history, no branches). This commit is hardcoded as an environment variable.
-- The workflow only compiles the things necessary for the `mlir-opt` executable and the MLIR Python bindings, as both are needed in our tests.
+- The workflow only compiles the things necessary for the `mlir-opt` executable to allow differential testing.
 - If we want to speed this CI job up further, we could pre-compile the mlir-opt executable and pull it in each time. Though notice that this will need manual recompilation if we decide to update the commit hash for the CI, whereas the current version does this fully automatically.
-- Notice that this CI job __only__ runs the tests in `tests/filecheck/mir-conversion/with-bindings` as all others are already run in the Python-based Testing job. 
-- Currently, the ninja installation seems to have issues with nodes that are deprecated. This might lead to this workflow failing in summer 23. I am piggybacking off of some of googles repos, so I am assuming that they will update this, when it becomes really necessary. Still, we should keep this in mind.
-- In order to not compile all of MLIR in each execution, the workflow uses [CCache](https://github.com/hendrikmuhs/ccache-action) for gh actions to cache compiled files. This cache is saved on the github action cache and restored each time before trying to rebuild. 
+- In order to not compile all of MLIR in each execution, the workflow uses the [caching action](https://docs.github.com/en/actions/using-workflows/caching-dependencies-to-speed-up-workflows) for gh actions to cache the build folder. This cache is saved on the github action cache and restored each time before trying to rebuild. 
 -  If we need to, this cache can be cleaned by following [this](https://github.com/hendrikmuhs/ccache-action/issues/28). 
-- Notice that the compiled files need to be linked again for each execution. I moved to clang with [LLD](https://lld.llvm.org/) to speed this up.
 
 # Github action caches ([official docu](https://docs.github.com/en/actions/using-workflows/caching-dependencies-to-speed-up-workflows#restrictions-for-accessing-a-cache))
 
@@ -22,3 +19,5 @@ So say we have `feature-a` based on `main` and `feature-b` based on `feature-a`.
 For a specific example, look at https://github.com/xdslproject/xdsl/pull/248. This is a branch on top of `mlir_based_ci` that wants to merge back into it. Tow actions were triggered: one on the push to this branch, the other on the PR. For the push, you can see that the jobs was (hand-)terminated, because the cache was not found. On the other hand, for the CI job on the PR creation, it succeeded in 3 minutes by finding the proper cache. This cache has previously been allocated on the ref of the `mlir_based_ci` branch by a push to that branch.
 
 In our repo, the merge of the #243 created a push and, therefore, a cache, on the `main` ref. In the future, when creating PRs, these PRs can then access this ref. However, checking caches on other refs __needs__ to be done with the `restore-keys` parameter. The normal `key` parameter only searches on the ref of this particular job.
+
+Finally, notice that there exists a (not documented) parameter `append-timestamps` for the cache action. This allows the use of just a single cache for all branches.
