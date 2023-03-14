@@ -1,12 +1,12 @@
 # Notes on compilation pipeline from Devito->MLIR -> llvm IR .so
 
-# Lowering Devito to XDSL
+### Lowering Devito to XDSL
 
 
-# Lowering xDSL to MLIR
+### Lowering xDSL to MLIR
 
 
-# Lowering MLIR to LLVM
+### Lowering MLIR to LLVM
 
 
-# Lowering LLVM to .so
+### Lowering LLVM to .so
