@@ -2,7 +2,7 @@
 
 ### Lowering Devito to XDSL
 
-The current `example.py` can be found on our branch, it applies the `iet_to_standard_mlir` pass
+The current `example.py` can be found on our branch; it applies the `iet_to_standard_mlir` pass
 
 ```
 python3 example.py > raw.mlir
@@ -30,5 +30,5 @@ cat llvm.mlir | mlir-translate --mlir-to-llvmir > llvm.ll
 ### Lowering LLVM to .so
 
 ```
-clang -shared llvm.ll -o kernel.so
+clang -O3 -shared llvm.ll -o kernel.so
 ```
