@@ -53,3 +53,7 @@ In generic syntax:
 ```
 
 You should be able to compile it to  a `reader` executable with `mlir-opt io.mlir --pass-pipeline="builtin.module(convert-func-to-llvm)" | mlir-translate --mlir-to-llvmir | clang -x ir - -o reader`
+
+Here is en exemple execution:
+
+```
