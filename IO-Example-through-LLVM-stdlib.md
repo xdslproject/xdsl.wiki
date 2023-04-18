@@ -57,3 +57,7 @@ You should be able to compile it to  a `reader` executable with `mlir-opt io.mli
 Here is en exemple execution:
 
 ```
+myterminalprompt:~$ ./reader 
+Hey reader, please print this, cheers.  
+Hey reader, please print this, cheers.
+```
