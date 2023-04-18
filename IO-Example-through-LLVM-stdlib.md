@@ -10,7 +10,7 @@ module{
 	
 	// MLIR's func dialect doesn't handle variadics at this point.
 	// To use e.g. printf, one have to use the llvm dialect at the time of writing.
-	// It can then be called with llvm.call, which has the samy syntax as func.call!
+	// It can then be called with llvm.call, which has the same syntax as func.call!
 	llvm.func @printf(!llvm.ptr<i8>) -> i32
 	
 	// Declare your main function
@@ -41,7 +41,7 @@ In generic syntax:
 
   // MLIR's func dialect doesn't handle variadics at this point.
   // To use e.g. printf, one have to use the llvm dialect at the time of writing.
-  // It can then be called with llvm.call, which has the samy syntax as func.call!
+  // It can then be called with llvm.call, which has the same syntax as func.call!
   "llvm.func"() ({
   }) {CConv = #llvm.cconv<ccc>, function_type = !llvm.func<i32 (ptr<i8>)>, linkage = #llvm.linkage<external>, sym_name = "printf"} : () -> ()
 
