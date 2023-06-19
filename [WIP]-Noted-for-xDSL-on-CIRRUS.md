@@ -5,3 +5,4 @@ module use $SHARED/modules
 module load sc-23
 ```
 
+Add `umask 0002` to `.bash_profile`
