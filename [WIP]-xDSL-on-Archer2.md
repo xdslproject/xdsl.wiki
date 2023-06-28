@@ -29,3 +29,11 @@ mkdir ../environments/python311
 source environments/python311/bin/activate
 ```
 
+# Custom shared environment
+
+```sh
+export SHARED=/work/d011/d011/shared
+module use $SHARED/modules
+module load sc-23
+```
+
