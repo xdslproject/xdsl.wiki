@@ -29,7 +29,7 @@ mkdir ../environments/python311
 source environments/python311/bin/activate
 ```
 
-# Custom shared environment
+#  Prepare custom shared environment
 
 ```sh
 export SHARED=/work/d011/d011/shared
