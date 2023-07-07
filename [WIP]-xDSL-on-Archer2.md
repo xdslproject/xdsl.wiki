@@ -35,5 +35,8 @@ source environments/python311/bin/activate
 export SHARED=/work/d011/d011/shared
 module use $SHARED/modules
 module load sc-23
+cd $SHARED
+cd software/devito/fast/
+
 ```
 
