@@ -84,6 +84,7 @@ export DEVITO_ARCH=cray
 export DEVITO_LANGUAGE=openmp
 export DEVITO_LOGGING=DEBUG
 export DEVITO_MPI=1
+export DEVITO_AUTOTUNING=aggressive
 # export DEVITO_PROFILING=advanced2
 
 # Archer specific
