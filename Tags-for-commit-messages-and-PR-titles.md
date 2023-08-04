@@ -20,6 +20,7 @@ PR title format: ``<tag: title>``
   * ci: continuous integration-related
   * reqs: package dependence updates
   * install: related to installation (pip ...)
+  * backend: related to backend implementation
 
 ``message`` should:
 
