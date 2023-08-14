@@ -4,8 +4,8 @@ Welcome to the xdsl wiki!
 
 An incomplete list of contribution guidelines:
 
- - if you would like to start working on an issue, please let us know by commenting on it or pinging us on Zulip
-   - the Zulip is an especially good place to get a discussion going on good approaches to get started
+ - if you would like to start working on an issue, please let us know by commenting on it or pinging us on [Zulip](https://xdsl.zulipchat.com)
+   - the [Zulip](https://xdsl.zulipchat.com) is an especially good place to get a discussion going on good approaches to get started
    - it is really helpful to add the conclusion of any offline discussions to the issue
  - when creating a branch, please prefix the branch name like so: "your-name/short-issue-description"
    - this lets us keep a neat hierarchy of branches in the repository
