@@ -11,7 +11,7 @@ An incomplete list of contribution guidelines:
    - this lets us keep a neat hierarchy of branches in the repository
  - if you are working on something related on an open PR, or would like to help move a PR forward, please let comment on the PR to let us know
    - please don't push directly to a branch created by another contributor without a prior discussion with them
- - when opening a PR, please follow the [prefix guidelines](../Tags-for-commit-messages-and-PR-titles)
+ - when opening a PR, please follow the [prefix guidelines](https://github.com/xdslproject/xdsl/wiki/Tags-for-commit-messages-and-PR-titles)
    - sometimes a PR will affect only one dialect, please add it in parentheses to the title, like so:
    - `dialects: (arith) add custom syntax` or `interpreter: (arith) add mulf implementation`
  - please try to address or reply to all comments on a PR
