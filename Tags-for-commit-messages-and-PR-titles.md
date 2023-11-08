@@ -21,6 +21,7 @@ PR title format: ``<tag: title>``
   * reqs: package dependence updates
   * install: related to installation (pip ...)
   * backend: related to backend implementation
+  * interactive: related to interactive tools
 
 ``message`` should:
 
