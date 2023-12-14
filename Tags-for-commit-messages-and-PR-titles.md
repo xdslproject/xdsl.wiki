@@ -10,7 +10,7 @@ PR title format: ``<tag: title>``
   * core: changes on the core part of xDSL (ir, textual format, ...)
   * rewriting: changes on xDSL rewrite engine
   * frontend: changes on the Python embedding of xDSL 
-  * dialects: changes on the dialects
+  * dialects: (dialect_name) changes on this dialects
   * docs: update documentation
   * tests: obv
   * examples: obv
@@ -31,5 +31,5 @@ PR title format: ``<tag: title>``
 
 Examples:
 
-* `xDSL: Add support for arithmetic operations`
+* `dialects: (arith) Add support for arithmetic operations`
 * `install: Update pypi installation`
