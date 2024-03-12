@@ -11,6 +11,7 @@ PR title format: ``<tag: title>``
   * rewriting: changes on xDSL rewrite engine
   * frontend: changes on the Python embedding of xDSL 
   * dialects: (dialect_name) changes on this dialects
+  * transformations: changes to rewrite patterns or passes
   * docs: update documentation
   * tests: obv
   * examples: obv
@@ -22,6 +23,9 @@ PR title format: ``<tag: title>``
   * install: related to installation (pip ...)
   * backend: related to backend implementation
   * interactive: related to interactive tools
+  * interpreter: related to the xDSL interpreter
+  * api: obv
+  * dependencies: obv
 
 ``message`` should:
 
