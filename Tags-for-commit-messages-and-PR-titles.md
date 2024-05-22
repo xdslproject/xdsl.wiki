@@ -1,6 +1,6 @@
 Commit message format: ``<tag: message>``
 
-PR title format: ``<tag: title>``
+PR title format: ``<tag: message>``
 
 ``tag`` should:
 
