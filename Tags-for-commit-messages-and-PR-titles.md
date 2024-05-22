@@ -1,6 +1,8 @@
-Commit message format: ``<tag: message>``
+Commit message format: ``tag: specifier? title (\n message)?``
 
-PR title format: ``<tag: message>``
+PR title format: ``tag: specifier? title``
+
+``specifier: `(` info `)` ``
 
 ``tag`` should:
 
@@ -27,11 +29,21 @@ PR title format: ``<tag: message>``
   * api: obv
   * dependencies: obv
 
-``message`` should:
+``title`` should:
 
 * start with an upper case letter
 * start with a verb in first person
 * be as short as possible
+
+``specifier`` should:
+* be lowercase
+* be enclosed by round brackets
+* be a dialect, group of dialects, or area of the codebase (e.g. `riscv`, `scf`, `parser`, ...)
+
+``message`` can be any multi-line message added to commits 
+if additional information is required. These should start
+on the next line of the commit message so that they are hidden from the overview.
+
 
 Examples:
 
