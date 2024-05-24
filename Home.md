@@ -15,13 +15,31 @@ An incomplete list of contribution guidelines:
  - please try to address or reply to all comments on a PR
    - this lets us minimise the chances of missing something important in a proposed change
 
-
-## Commit and PR message formatting:
-
 We strive to have a simple and machine readable commit and PR message format in this project.
 
-- Commit messages: ``tag: specifier? title (\n message)?``
+Examples:
+
+* `dialects: (arith) Add support for arithmetic operations`
+* `install: Update pypi installation`
+
+This is the preferred format:
+
 - PR titles: ``tag: specifier? title``
+
+``specifier`` should:
+* be lowercase
+* be enclosed by round brackets
+* be a dialect, group of dialects, or area of the code base (e.g. `riscv`, `scf`, `parser`, ...)
+
+``title`` should:
+
+* start with an upper case letter
+* start with a verb in first person
+* be as short as possible
+
+Commit messages will contain the PR description when the PR is merged.
+
+## Tags and labels
 
 ``tag`` should:
 
@@ -47,23 +65,4 @@ We strive to have a simple and machine readable commit and PR message format in 
   * api: obv
   * dependencies: obv
 
-``specifier`` should:
-* be lowercase
-* be enclosed by round brackets
-* be a dialect, group of dialects, or area of the code base (e.g. `riscv`, `scf`, `parser`, ...)
-
-``title`` should:
-
-* start with an upper case letter
-* start with a verb in first person
-* be as short as possible
-
-``message`` can be any multi-line message added to commits 
-if additional information is required. These should start
-on the next line of the commit message so that they are hidden from the overview.
-
-
-Examples:
-
-* `dialects: (arith) Add support for arithmetic operations`
-* `install: Update pypi installation`
+Please also select the corresponding label in the GitHub UI
