@@ -64,5 +64,6 @@ Commit messages will contain the PR description when the PR is merged.
   * interpreter: related to the xDSL interpreter
   * api: obv
   * dependencies: obv
+  * tool: CLI tools (xdsl-opt, xdsl-run, ...)
 
 Please also select the corresponding label in the GitHub UI
